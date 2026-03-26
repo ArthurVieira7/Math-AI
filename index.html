@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>MathAI | Calculadora Inteligente</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <h1>Math<span>AI</span></h1>
+            </div>
+            <p class="tagline">IA de cálculos matemáticos</p>
+        </header>
+        <div class="card main-card">
+            <div class="card-header">
+                <i class="fas fa-microchip"></i>
+                <h2>Calculadora Inteligente</h2>
+            </div>
+            <div class="input-group">
+                <input type="text" id="mathInput" placeholder="Digite seu cálculo aqui... Ex: 2+2*3, 10/2, 5^2, sqrt(16)" class="math-input">
+                <button id="calculateBtn" class="btn-primary">
+                    <i class="fas fa-calculator"></i> Calcular
+                </button>
+            </div>
+            <div id="resultArea" class="result-area">
+                <div class="result-header">
+                    <i class="fas fa-chalkboard"></i> Resultado:
+                </div>
+                <div id="resultValue" class="result-value">—</div>
+                
+                <div class="steps-header">
+                    <i class="fas fa-list-ol"></i> Passo a passo:
+                </div>
+                <div id="stepsContainer" class="steps-container">
+                    Aguardando cálculo...
+                </div>
+            </div>
+        </div>
+        <div class="card calculator-card">
+            <div class="card-header">
+                <i class="fas fa-calculator"></i>
+                <h2>Calculadora Rápida</h2>
+            </div>
+            <div class="calc-screen" id="calcScreen">0</div>
+            <div class="calc-buttons">
+                <button class="calc-btn func" data-action="clear">C</button>
+                <button class="calc-btn func" data-action="back">⌫</button>
+                <button class="calc-btn func" data-action="sqrt">√</button>
+                <button class="calc-btn oper" data-op="/">÷</button>
+                
+                <button class="calc-btn num" data-num="7">7</button>
+                <button class="calc-btn num" data-num="8">8</button>
+                <button class="calc-btn num" data-num="9">9</button>
+                <button class="calc-btn oper" data-op="*">×</button>
+                
+                <button class="calc-btn num" data-num="4">4</button>
+                <button class="calc-btn num" data-num="5">5</button>
+                <button class="calc-btn num" data-num="6">6</button>
+                <button class="calc-btn oper" data-op="-">-</button>
+                
+                <button class="calc-btn num" data-num="1">1</button>
+                <button class="calc-btn num" data-num="2">2</button>
+                <button class="calc-btn num" data-num="3">3</button>
+                <button class="calc-btn oper" data-op="+">+</button>
+                
+                <button class="calc-btn num" data-num="0">0</button>
+                <button class="calc-btn num" data-num=".">.</button>
+                <button class="calc-btn equal" data-action="equal" colspan="2">=</button>
+            </div>
+            <button id="sendToAI" class="btn-secondary">
+                <i class="fas fa-arrow-right"></i> Enviar para IA
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

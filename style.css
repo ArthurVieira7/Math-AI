@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #0a0f1e 0%, #03060c 100%);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    padding: 1.5rem;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 1.8rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 0.3rem;
+}
+
+.logo i {
+    font-size: 2rem;
+    color: #0ff;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #fff, #0ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.logo span {
+    font-weight: 300;
+    color: #0ff;
+}
+
+.tagline {
+    color: #8a9bb5;
+    font-size: 0.85rem;
+}
+
+/* Cards */
+.card {
+    background: rgba(12, 20, 35, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    padding: 1.2rem;
+    margin-bottom: 1.2rem;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(0, 255, 255, 0.2);
+}
+
+.card-header i {
+    font-size: 1.3rem;
+    color: #0ff;
+}
+
+.card-header h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #eef5ff;
+}
+
+/* Input */
+.input-group {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+.math-input {
+    flex: 1;
+    background: #07111f;
+    border: 1px solid #2a3a55;
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    color: #e0f0ff;
+    font-size: 1rem;
+    font-family: 'Inter', monospace;
+    transition: all 0.2s;
+}
+
+.math-input:focus {
+    outline: none;
+    border-color: #0ff;
+}
+
+/* Botões */
+.btn-primary, .btn-secondary {
+    background: linear-gradient(95deg, #0a2848, #0a1a30);
+    border: 1px solid #0ff;
+    color: #0ff;
+    padding: 0.8rem 1.2rem;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+.btn-primary:hover, .btn-secondary:hover {
+    background: #0ff;
+    color: #0a0f1e;
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    width: 100%;
+    margin-top: 0.8rem;
+    justify-content: center;
+}
+
+/* Resultado */
+.result-area {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 16px;
+    padding: 1rem;
+    margin-top: 0.5rem;
+}
+
+.result-header, .steps-header {
+    font-weight: 600;
+    color: #0ff;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.result-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    word-break: break-word;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    background: rgba(0, 255, 255, 0.05);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.steps-container {
+    color: #cbdbe6;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    background: #030b14;
+    padding: 0.8rem;
+    border-radius: 12px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* Calculadora */
+.calc-screen {
+    background: #010a12;
+    padding: 0.8rem;
+    border-radius: 12px;
+    text-align: right;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #0ff;
+    margin-bottom: 1rem;
+    border: 1px solid #0f33;
+    min-height: 65px;
+    word-break: break-word;
+}
+
+.calc-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.calc-btn {
+    background: #0f1a2c;
+    border: none;
+    padding: 12px 0;
+    border-radius: 12px;
+    color: #d0eaff;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.1s;
+}
+
+.calc-btn:active {
+    transform: scale(0.95);
+}
+
+.calc-btn.oper, .calc-btn.func {
+    background: #12263f;
+    color: #6fcbff;
+}
+
+.calc-btn.equal {
+    background: #0ff;
+    color: #0a0f1e;
+    font-weight: bold;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    body {
+        padding: 1rem;
+    }
+    
+    .input-group {
+        flex-direction: column;
+    }
+    
+    .result-value {
+        font-size: 1.4rem;
+    }
+    
+    .calc-btn {
+        padding: 10px 0;
+        font-size: 1rem;
+    }
+}
+
+/* Scrollbar personalizada */
+.steps-container::-webkit-scrollbar {
+    width: 6px;
+}
+
+.steps-container::-webkit-scrollbar-track {
+    background: #07111f;
+    border-radius: 10px;
+}
+
+.steps-container::-webkit-scrollbar-thumb {
+    background: #0ff;
+    border-radius: 10px;
+}
